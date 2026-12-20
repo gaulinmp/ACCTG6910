@@ -1,0 +1,28 @@
+# Python virtual environment (created by uv)
+.venv/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Local environment files
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Copyrighted reading PDFs (kept locally, not in git)
+papers/**/*.pdf
+papers/*.pdf
