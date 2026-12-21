@@ -3,14 +3,14 @@
 [Registrar link](https://class-schedule.app.utah.edu/main/1274/sections.html?subj=ACCTG&catno=6910)
 
 **Theme:** AI and LLMs in accounting and finance research
-**Schedule:** Wednesdays, 6:00–9:00 PM (14 regular class meetings + Finals Week; Spring Break Mar 10, Reading Day Apr 28)
+**Schedule:** Wednesdays, 6:00–9:00 PM (14 class meetings; Spring Break Mar 10, Reading Day Apr 28; no finals-week meeting)
 **Enrollment:** 17 students (6 teams: five teams of 3, one team of 2)
 **Format:** Weekly paper presentations and discussions.
 **Grading:** Participation & weekly prep **45%** *(25% written pre-class prep/role memos, 20% in-class discussion)*, team presentations **30%**, and a two-track individual final project **25%**. *(Synced to `ACCTG6910Syllabus_Draft.docx` on Dec 2.)*
 
 This README holds the finalized weekly schedule with Spring 2027 dates, the course's storyline, teaching tips for a 17-student evening MACC seminar, and the status of the paper PDFs.
 
-**Student-facing course site:** [`docs/`](docs/index.md) holds a plain Jekyll page for GitHub Pages: a schedule table that links to a 3-hour plan for each week, with role prompts for Weeks 4–12. To turn it on, go to repo **Settings → Pages → Deploy from a branch → `main` / `/docs`**. No build workflow is needed. Edit `docs/index.md` directly.
+**Student-facing course site:** [`docs/`](docs/index.md) holds a plain Jekyll page for GitHub Pages: a schedule table that links to a 3-hour plan for each week, with role prompts for Weeks 4–12, and a bibliography linking each paper's published version and its SSRN or free working-paper version. To turn it on, go to repo **Settings → Pages → Deploy from a branch → `main` / `/docs`**. No build workflow is needed. Edit `docs/index.md` directly.
 
 ---
 
@@ -49,7 +49,7 @@ Two recurring analytical threads tie the semester together:
 ## 2. Weekly schedule (Spring 2027 — Wednesdays, 6:00–9:00 PM)
 
 **University of Utah Spring 2027 calendar (verified):** Classes begin **Mon, Jan 11**; Spring Break is **Mar 6–14** (no class **Wed, Mar 10**); classes end **Tue, Apr 27**; **Reading Day** is **Wed, Apr 28** (no class); Final Exam Period is **Thu, Apr 29 – Wed, May 5**.
-> **Calendar note:** Meeting on Wednesdays avoids both Monday holidays (MLK Day Jan 18 and Presidents' Day Feb 15), but **Reading Day (Apr 28)** means there are **14 regular Wednesday meetings** plus the **Finals Week slot (Wed, May 5)**. Below, Week 13 combines Synthesis + Draft Workshop (90 min each in the 3-hour block) and Week 14 holds the pitches. *Alternative:* keep Synthesis (Apr 14) and Draft Workshop (Apr 21) as separate 3-hour sessions and hold the 17 pitches during the scheduled Finals slot on **Wed, May 5 (6:00–9:00 PM)**.
+> **Calendar note:** Meeting on Wednesdays avoids both Monday holidays (MLK Day Jan 18 and Presidents' Day Feb 15), but **Reading Day (Apr 28)** means there are **14 regular Wednesday meetings**. The course does **not** use the Finals Week slot (Wed, May 5). Week 13 combines Synthesis + Draft Workshop (90 min each in the 3-hour block), Week 14 holds the pitches, and the final deliverable is due at the end of Week 14.
 
 **Key:** `*` marks a team-led paper (12 total across 6 teams). **[S]** = on the original draft syllabus. **[R]** = from the Estimize paper's references. **[N]** = added in the Dec 1–2 literature expansion. Optional readings are in *italics*. In weeks with multiple readings, everyone reads the `*` paper(s) closely and supporting papers at Keshav's "second pass" level (see §3).
 
@@ -69,9 +69,8 @@ Two recurring analytical threads tie the semester together:
 | 11 | Mar 31 | **Tax, ML, and AI in compliance & enforcement** | \*Guenther, Peterson, Searcy & Williams (2023), *Tax disclosures and ETR prediction using ML*, TAR 98(5) [S] *(moved from Week 5)*. **Aslett, Cantens, Chastel, Crown & Hamilton (Aug 2025)**, *Generative Artificial Intelligence for Compliance Risk Analysis: Applications in Tax and Customs Administration*, IMF Technical Notes & Manuals [N] *(second pass)*. *GAO (Mar 2026), Artificial Intelligence: IRS Actions Needed to Address Skills Gaps, Information Quality, and Strategic Management* [N] *(IRS 120+ AI use cases & Large Partnership Compliance audit-selection models)*. | Team 5 *(2nd)* |
 | 12 | Apr 7 | **Firms and the accounting workforce** | \*Choi & Xie (2026), *Human + AI in accounting*, JAR [S] *(published JAR version, now saved in `papers/`)*. Berger, Cai, Qiu & Shen (2024), SSRN [S] *(second pass)*. *Babina, Fedyk, He & Hodson (2024), JFE* [N]. *Eisfeldt, Schubert & Zhang, NBER WP 31222* [N]. | Team 6 *(2nd)* |
 | 13 | Apr 14 | **Synthesis & Final Project Workshop** | **Part 1 (90 min):** Build (a) the **identification matrix** and (b) the **findings scorecard** (gains/nulls/losses, **individual vs. collective effects**, and **model vintage**), testing Cao et al. (verification costs) and Liu & Subasi (substitutes vs. complements). **Part 2 (90 min):** Structured small-group peer review of 1-to-2-page Track A/B drafts circulated beforehand. | Instructor + Students |
-| 14 | Apr 21 | **Final project pitches and wrap-up** *(last regular class)* | 17 × 5-minute pitches (~120 min with transitions & brief Q&A), followed by course wrap-up. *(See calendar note above if moving pitches to May 5.)* | Students |
+| 14 | Apr 21 | **Final project pitches and wrap-up** *(last regular class)* | 17 × 5-minute pitches (~120 min with transitions & brief Q&A), followed by course wrap-up. **Final deliverable due at the end of the week.** | Students |
 | — | Apr 28 | *Reading Day* | *No class* | — |
-| Finals | May 5 | **Final deliverable due** | Final 3-to-5-page Track A Research Proposal or Track B Applied Evaluation Memo due. *(No in-person exam unless pitches are shifted here.)* | Students |
 
 ### Team structure for 17 students
 
@@ -190,8 +189,7 @@ Giving MACC students two tracks keeps the empirical rigor identical while matchi
 - **Week 6 (Feb 17):** One-paragraph idea (declaring Track A or Track B).
 - **Week 10 (Mar 24):** Half-page check-in specifying the data/setting and identification or pilot-evaluation design.
 - **Week 13 (Apr 14):** 1-to-2-page draft circulated ahead of class for structured small-group peer review.
-- **Week 14 (Apr 21):** 5-minute pitch to the class (17 pitches ≈ 120 min with transitions).
-- **Finals Week (May 5):** Final 3–5 page deliverable due.
+- **Week 14 (Apr 21):** 5-minute pitch to the class (17 pitches ≈ 120 min with transitions). Final 3–5 page deliverable due at the end of the week (finals week dropped).
 
 ---
 
