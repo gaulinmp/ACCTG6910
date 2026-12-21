@@ -16,6 +16,8 @@ Team-led papers are in **bold**; everyone reads them closely. Other required pap
 
 ## Schedule
 
+<!-- plan:schedule -->
+
 | Wk | Date | Part | Topic | Papers | Leads |
 |---|---|---|---|---|---|
 | [1](#week-1) | Jan 13 | I | Kickoff: why AI matters for accounting now | [Keshav (2007)](#keshav07); [Eulerich et al. (2024)](#eulerich24); [Graham & Tucker (2026)](#graham26) | Instructor |
@@ -26,14 +28,16 @@ Team-led papers are in **bold**; everyone reads them closely. Other required pap
 | [6](#week-6) | Feb 17 | II | LLMs as a research tool: measurement & bias (lab) | **[de Kok (2025)](#dekok25)**; [Ludwig, Mullainathan & Rambachan (2026)](#ludwig26); [Kim, Muhn & Nikolaev (withdrawn)](#kim24) | Team 3 |
 | [7](#week-7) | Feb 24 | II | AI in the audit | **[Law & Shen (2025)](#law25)**; **[Peecher et al. (2026)](#peecher26)**; [Fedyk et al. (2022)](#fedyk22) | Teams 4 & 5 |
 | [8](#week-8) | Mar 3 | II | Preparers: GenAI in financial reporting & AI washing | **[Blankespoor, deHaan & Li (2026)](#blankespoor26b)**; [Li (WP), *AI Washing*](#li25) | Team 6 |
-| — | Mar 10 | | *Spring Break, no class* | | |
+| — | Mar 10 |  | *Spring Break, no class* |  |  |
 | [9](#week-9) | Mar 17 | II | Investors and intermediaries | **[Ecker, Li, Li & Wu (2026)](#ecker26)**; **[Bradshaw, Ma, Yost & Zou (2026)](#bradshaw26)**; [Blankespoor, Croom & Grant (2026)](#blankespoor26a) | Teams 1 & 2 |
 | [10](#week-10) | Mar 24 | III | Does GenAI level the playing field? Two designs, one answer? | **[Liu & Subasi (2026 WP)](#liu26)**; **[Bertomeu, Lin, Liu & Ni (2025)](#bertomeu25)** | Teams 3 & 4 |
 | [11](#week-11) | Mar 31 | III | Tax, ML, and AI in compliance & enforcement | **[Guenther et al. (2023)](#guenther23)**; [Aslett et al. (IMF, 2025)](#aslett25) | Team 5 |
 | [12](#week-12) | Apr 7 | III | Firms and the accounting workforce | **[Choi & Xie (2026)](#choi26)**; [Berger, Cai, Qiu & Shen (2024)](#berger24) | Team 6 |
 | [13](#week-13) | Apr 14 | III | Synthesis & final project workshop | Your notes from Weeks 1–12 | Everyone |
 | [14](#week-14) | Apr 21 | III | Final project pitches & wrap-up; **final project due end of week** | — | Everyone |
-| — | Apr 28 | | *Reading Day, no class* | | |
+| — | Apr 28 |  | *Reading Day, no class* |  |  |
+
+<!-- /plan:schedule -->
 
 There is no class or exam during finals week. The final project is due at the end of Week 14.
 
@@ -53,6 +57,8 @@ From Week 4 on, everyone not presenting takes one role (2–3 people per role). 
 **A typical night:** 6:00 warm-up · 6:10 team presentation (≤ 12 slides) · 6:40 role-led discussion · 7:25 break · 7:35 second team or second-pass paper · 8:45 wrap-up: *"What would it take to believe this more, and what does it mean for practice?"*
 
 ---
+
+<!-- plan:weeks -->
 
 # Part I: The question (Weeks 1–4)
 
@@ -278,11 +284,11 @@ The bridge from methods to conclusions: two papers ask a similar question with d
 | Follow-up researcher | Design a fair pilot to evaluate an agency's audit-selection model. |
 | Skeptic | Who bears the cost of false positives, and does the paper measure it? |
 
-*Optional:* [GAO (Mar 2026), GAO-26-107522](#gao26).
+*Optional:* [GAO (2026)](#gao26).
 
 ## Week 12 · Apr 7: Firms and the accounting workforce {#week-12}
 
-**Before Week 13:** circulate your 1–2 page project draft.
+**Due:** your 1–2 page project draft, circulated before Week 13.
 
 - **6:00–6:10** Warm-up.
 - **6:10–6:40** Team 6 presents [Choi & Xie](#choi26).
@@ -311,16 +317,20 @@ The bridge from methods to conclusions: two papers ask a similar question with d
 
 ## Week 14 · Apr 21: Pitches & wrap-up {#week-14}
 
-**Due by the end of Week 14:** the final 3–5 page Track A research proposal or Track B applied evaluation memo. There is no finals-week meeting.
+**Due:** the final 3–5 page Track A research proposal or Track B applied evaluation memo, by the end of Week 14. There is no finals-week meeting.
 
 - **6:00–8:15** Five-minute final project pitches with brief Q&A (short break midway).
 - **8:15–9:00** Course wrap-up: who gains from AI, by how much, and how do we know?
+
+<!-- /plan:weeks -->
 
 ---
 
 # Bibliography {#bibliography}
 
 Each entry links the published version first (by journal abbreviation), then a free version: SSRN where available, otherwise another working-paper copy. Published links may need university access. Free versions do not, but they can differ from the final article.
+
+<!-- plan:bibliography -->
 
 - <span id="acemoglu25"></span>Acemoglu (2025). The simple macroeconomics of AI. *Economic Policy* 40(121). [EP](https://doi.org/10.1093/epolic/eiae042) · [NBER WP](https://www.nber.org/papers/w32487)
 - <span id="agrawal19"></span>Agrawal, Gans & Goldfarb (2019). Exploring the impact of artificial intelligence: Prediction versus judgment. *Information Economics and Policy* 47. [IEP](https://doi.org/10.1016/j.infoecopol.2019.05.001) · [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3177467)
@@ -372,3 +382,5 @@ Each entry links the published version first (by journal abbreviation), then a f
 - <span id="peecher26"></span>Peecher, Pietsch, Stirnkorb & Yamoah (2026). Coping with changing skill requirements: Does disaffirmation versus affirmation affect auditors' reliance on AI-supported advice from specialists? *Contemporary Accounting Research* 43(2). [CAR](https://doi.org/10.1111/1911-3846.70040) · [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4409843)
 - <span id="shanthikumar26"></span>Shanthikumar & Yoo (2026). Beyond automation: AI and the human value of sell-side analysts. *Journal of Accounting Research*. [JAR](https://doi.org/10.1111/1475-679x.70083) · [SSRN](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5040339)
 - <span id="vanderheijden22"></span>van der Heijden (2022). Predicting industry sectors from financial statements: An illustration of machine learning in accounting research. *The British Accounting Review* 54(5). [BAR](https://doi.org/10.1016/j.bar.2022.101096)
+
+<!-- /plan:bibliography -->

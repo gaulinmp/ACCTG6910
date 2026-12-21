@@ -26,3 +26,7 @@ dist/
 # Copyrighted reading PDFs (kept locally, not in git)
 papers/**/*.pdf
 papers/*.pdf
+
+# Student names
+roster.yml
+canvas/pages/teams.html

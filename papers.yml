@@ -1,0 +1,447 @@
+# One entry per paper; the key is what plan.md and weeks/*.md refer to.
+# short   label used in schedules        cite   bibliography entry
+# links   published version first        pdf    filename in papers/ (omit if there is none)
+# origin  S = original syllabus, R = Estimize paper's references, N = Dec 1–2 expansion
+# note    instructor note, shown in the README only
+
+acemoglu25:
+  short: Acemoglu (2025)
+  cite: Acemoglu (2025). The simple macroeconomics of AI. *Economic Policy* 40(121).
+  links:
+    EP: https://doi.org/10.1093/epolic/eiae042
+    NBER WP: https://www.nber.org/papers/w32487
+  pdf: Acemoglu_2025_Simple_Macroeconomics_of_AI_NBERw32487.pdf
+  origin: N
+
+agrawal19:
+  short: Agrawal, Gans & Goldfarb (2019)
+  cite: 'Agrawal, Gans & Goldfarb (2019). Exploring the impact of artificial intelligence: Prediction versus judgment. *Information Economics and Policy* 47.'
+  links:
+    IEP: https://doi.org/10.1016/j.infoecopol.2019.05.001
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3177467
+  pdf: Agrawal_Gans_Goldfarb_2018_Prediction_vs_Judgment_NBERw24626.pdf
+  origin: R
+
+aslett25:
+  short: Aslett et al. (IMF, 2025)
+  cite: 'Aslett, Cantens, Chastel, Crown & Hamilton (2025). Generative artificial intelligence for compliance risk analysis: Applications in tax and customs administration. *IMF Technical Notes and Manuals* 2025/013.'
+  links:
+    IMF: https://www.elibrary.imf.org/view/journals/005/2025/013/005.2025.issue-013.xml
+  pdf: Aslett_et_al_2025_GenAI_Tax_Customs_Compliance_IMF.pdf
+  origin: N
+
+babina24:
+  short: Babina, Fedyk, He & Hodson (2024)
+  cite: Babina, Fedyk, He & Hodson (2024). Artificial intelligence, firm growth, and product innovation. *Journal of Financial Economics* 151.
+  links:
+    JFE: https://doi.org/10.1016/j.jfineco.2023.103745
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3651052
+  origin: N
+
+bao20:
+  short: Bao et al. (2020)
+  cite: Bao, Ke, Li, Yu & Zhang (2020). Detecting accounting fraud in publicly traded U.S. firms using a machine learning approach. *Journal of Accounting Research* 58(1).
+  links:
+    JAR: https://doi.org/10.1111/1475-679X.12292
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3538453
+  pdf: Bao_et_al_2020_Detecting_Accounting_Fraud_ML_JAR.pdf
+  origin: N
+
+becker25:
+  short: Becker et al. (METR, 2025)
+  cite: Becker, Rush, Barnes & Rein (2025). Measuring the impact of early-2025 AI on experienced open-source developer productivity. METR working paper.
+  links:
+    arXiv: https://arxiv.org/abs/2507.09089
+    METR summary: https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/
+  pdf: Becker_et_al_2025_AI_OpenSource_Dev_Productivity_METR.pdf
+  origin: N
+  note: 19% **slower**
+
+berger24:
+  short: Berger, Cai, Qiu & Shen (2024)
+  cite: 'Berger, Cai, Qiu & Shen (2024). Employer and employee responses to generative AI: Early evidence. Working paper.'
+  links:
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4874061
+  pdf: Berger_Cai_Qiu_Shen_2024_GenAI_Employer_Employee_SSRN.pdf
+  origin: S
+
+bertomeu25:
+  short: Bertomeu, Lin, Liu & Ni (2025)
+  cite: 'Bertomeu, Lin, Liu & Ni (2025). The impact of generative AI on information processing: Evidence from the ban of ChatGPT in Italy. *Journal of Accounting and Economics* 80(1).'
+  links:
+    JAE: https://doi.org/10.1016/j.jacceco.2025.101782
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5118661
+  pdf: Bertomeu_Lin_Liu_Ni_2025_Italy_ChatGPT_Ban_JAE.pdf
+  origin: R
+  note: Italy's ChatGPT ban
+
+bick26:
+  short: Bick, Blandin & Deming (2026)
+  cite: Bick, Blandin & Deming (2026). The rapid adoption of generative AI. *Management Science* 72(10).
+  links:
+    MS: https://doi.org/10.1287/mnsc.2025.02523
+    NBER WP: https://www.nber.org/papers/w32966
+  origin: R
+
+blankespoor26a:
+  short: Blankespoor, Croom & Grant (2026)
+  cite: Blankespoor, Croom & Grant (2026). Generative AI and investor processing of financial information. *Journal of Accounting and Economics* 82(2).
+  links:
+    JAE: https://doi.org/10.1016/j.jacceco.2026.101908
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5053905
+  pdf: Blankespoor_Croom_Grant_2026_GenAI_Investor_Processing_JAE.pdf
+  origin: R
+
+blankespoor26b:
+  short: Blankespoor, deHaan & Li (2026)
+  cite: Blankespoor, deHaan & Li (2026). Generative AI in financial reporting. *Journal of Accounting Research* 64(3).
+  links:
+    JAR: https://doi.org/10.1111/1475-679x.70050
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4986017
+  pdf: Blankespoor_deHaan_Li_2026_GenAI_Financial_Reporting_JAR.pdf
+  origin: S
+
+bradshaw26:
+  short: Bradshaw, Ma, Yost & Zou (2026)
+  cite: 'Bradshaw, Ma, Yost & Zou (2026). Generative AI use by capital market information intermediaries: Evidence from Seeking Alpha. *Journal of Accounting Research* 64(3).'
+  links:
+    JAR: https://doi.org/10.1111/1475-679x.70053
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5226562
+  pdf: Bradshaw_Ma_Yost_Zou_2026_GenAI_Seeking_Alpha_JAR.pdf
+  origin: S
+
+brynjolfsson26:
+  short: Brynjolfsson, Chandar & Chen (*Canaries*, 2026)
+  cite: Brynjolfsson, Chandar & Chen (2026). Canaries in the coal mine? Six facts about the recent employment effects of artificial intelligence. Stanford Digital Economy Lab working paper (Aug 2026 revision).
+  links:
+    Stanford: https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf
+  pdf: Brynjolfsson_Chandar_Chen_2026_Canaries_in_the_Coal_Mine.pdf
+  origin: N
+  note: 'ADP payroll: ages 22–25 in exposed jobs ~19% below trend'
+
+brynjolfsson25:
+  short: Brynjolfsson, Li & Raymond (2025)
+  cite: Brynjolfsson, Li & Raymond (2025). Generative AI at work. *Quarterly Journal of Economics* 140(2).
+  links:
+    QJE: https://doi.org/10.1093/qje/qjae044
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4426942
+  pdf: Brynjolfsson_Li_Raymond_2025_GenAI_at_Work_QJE.pdf
+  origin: R
+
+cao26:
+  short: Cao, Chen, Ma & Srinivasan (2026)
+  cite: 'Cao, Chen, Ma & Srinivasan (2026). Generative AI in capital markets: Information production, dissemination, and processing. *Journal of Accounting Research* 64(3).'
+  links:
+    JAR: https://doi.org/10.1111/1475-679x.70061
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6806138
+  pdf: Cao_Chen_Ma_Srinivasan_2026_GenAI_Capital_Markets_JAR.pdf
+  origin: N
+
+cao24:
+  short: Cao, Jiang, Wang & Yang (2024)
+  cite: 'Cao, Jiang, Wang & Yang (2024). From man vs. machine to man + machine: The art and AI of stock analyses. *Journal of Financial Economics* 160.'
+  links:
+    JFE: https://doi.org/10.1016/j.jfineco.2024.103910
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3840538
+  origin: R
+
+cao23:
+  short: Cao, Jiang, Yang & Zhang (2023)
+  cite: 'Cao, Jiang, Yang & Zhang (2023). How to talk when a machine is listening: Corporate disclosure in the age of AI. *Review of Financial Studies* 36(9).'
+  links:
+    RFS: https://doi.org/10.1093/rfs/hhad021
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3683802
+  pdf: Cao_Jiang_Yang_Zhang_2023_Machine_Is_Listening_RFS.pdf
+  origin: N
+
+chen22:
+  short: Chen, Cho, Dou & Lev (2022)
+  cite: Chen, Cho, Dou & Lev (2022). Predicting future earnings changes using machine learning and detailed financial data. *Journal of Accounting Research* 60(2).
+  links:
+    JAR: https://doi.org/10.1111/1475-679X.12429
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3741015
+  pdf: Chen_Cho_Dou_Lev_2022_Predicting_Earnings_Changes_ML_JAR.pdf
+  origin: R
+
+cheng25:
+  short: Cheng, Lin & Zhao (2025)
+  cite: Cheng, Lin & Zhao (2025). Does generative AI facilitate investor trading? Early evidence from ChatGPT outages. *Journal of Accounting and Economics* 80(2–3).
+  links:
+    JAE: https://doi.org/10.1016/j.jacceco.2025.101821
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4872189
+  origin: R
+  note: ChatGPT outages
+
+choi26:
+  short: Choi & Xie (2026)
+  cite: 'Choi & Xie (2026). Human + AI in accounting: Early evidence from the field. *Journal of Accounting Research* 64(3).'
+  links:
+    JAR: https://doi.org/10.1111/1475-679x.70052
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5240924
+  pdf: Choi_Xie_2026_Human_AI_Accounting_JAR.pdf
+  origin: S
+  note: published JAR version
+
+commerford22:
+  short: Commerford et al. (2022)
+  cite: 'Commerford, Dennis, Joe & Ulla (2022). Man versus machine: Complex estimates and auditor reliance on artificial intelligence. *Journal of Accounting Research* 60(1).'
+  links:
+    JAR: https://doi.org/10.1111/1475-679X.12407
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4072876
+  pdf: Commerford_et_al_2022_Man_Versus_Machine_JAR.pdf
+  origin: S
+
+croom26:
+  short: Croom (2026)
+  cite: 'Croom (2026). Interactivity and illusions of ability: How using generative AI affects investor judgments. *Journal of Accounting Research* 64(2).'
+  links:
+    JAR: https://doi.org/10.1111/1475-679X.70017
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4852574
+  origin: R
+
+dekok25:
+  short: de Kok (2025)
+  cite: de Kok (2025). ChatGPT for textual analysis? How to use generative LLMs in accounting research. *Management Science* 71(9).
+  links:
+    MS: https://doi.org/10.1287/mnsc.2023.03253
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4429658
+  pdf: deKok_2025_ChatGPT_for_Textual_Analysis_MS.pdf
+  origin: S
+
+dellacqua26:
+  short: Dell'Acqua et al. (2026)
+  cite: 'Dell''Acqua et al. (2026). Navigating the jagged technological frontier: Field experimental evidence of the effects of artificial intelligence on knowledge worker productivity and quality. *Organization Science* 37(2).'
+  links:
+    OrgSci: https://doi.org/10.1287/orsc.2025.21838
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4573321
+  origin: R
+
+doshi24:
+  short: Doshi & Hauser (2024)
+  cite: Doshi & Hauser (2024). Generative AI enhances individual creativity but reduces the collective diversity of novel content. *Science Advances* 10(28).
+  links:
+    SciAdv: https://doi.org/10.1126/sciadv.adn5290
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4535536
+  pdf: Doshi_Hauser_2024_GenAI_Creativity_Diversity_SciAdv.pdf
+  origin: N
+  note: 9 pp.; introduces homogenization early
+
+ecker26:
+  short: Ecker, Li, Li & Wu (2026)
+  cite: 'Ecker, Li, Li & Wu (2026). How stock market participants use generative artificial intelligence: Evidence from user-platform interaction data. *Journal of Accounting Research* 64(3).'
+  links:
+    JAR: https://doi.org/10.1111/1475-679x.70051
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5224596
+  pdf: Ecker_Li_Li_Wu_2026_GenAI_Stock_Market_JAR.pdf
+  origin: S
+
+eisfeldt23:
+  short: Eisfeldt, Schubert & Zhang (2023)
+  cite: Eisfeldt, Schubert & Zhang (2023). Generative AI and firm values. Working paper.
+  links:
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4440717
+    NBER WP: https://www.nber.org/papers/w31222
+  pdf: Eisfeldt_Schubert_Zhang_2026_GenAI_Firm_Values_NBERw31222.pdf
+  origin: N
+
+eloundou24:
+  short: Eloundou et al. (2024)
+  cite: 'Eloundou, Manning, Mishkin & Rock (2024). GPTs are GPTs: Labor market impact potential of LLMs. *Science* 384.'
+  links:
+    Science: https://doi.org/10.1126/science.adj0998
+    arXiv: https://arxiv.org/abs/2303.10130
+  pdf: Eloundou_et_al_2024_GPTs_are_GPTs_Science.pdf
+  origin: R
+
+eulerich24:
+  short: Eulerich et al. (2024)
+  cite: Eulerich, Sanatizadeh, Vakilzadeh & Wood (2024). Is it all hype? ChatGPT's performance and disruptive potential in the accounting and auditing industries. *Review of Accounting Studies* 29.
+  links:
+    RAST: https://doi.org/10.1007/s11142-024-09833-9
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4452175
+  pdf: Eulerich_et_al_2024_ChatGPT_Hype_Accounting_Auditing_RAST.pdf
+  origin: N
+  note: CPA/CMA/CIA/EA exams; immediate MACC hook
+
+fedyk22:
+  short: Fedyk et al. (2022)
+  cite: Fedyk, Hodson, Khimich & Fedyk (2022). Is artificial intelligence improving the audit process? *Review of Accounting Studies* 27(3).
+  links:
+    RAST: https://doi.org/10.1007/s11142-022-09697-x
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3853231
+  pdf: Fedyk_et_al_2022_AI_Audit_RAST.pdf
+  origin: S
+
+gao26:
+  short: GAO (2026)
+  cite: 'GAO (2026). Artificial intelligence: IRS actions needed to address skills gaps, information quality, and strategic management. GAO-26-107522.'
+  links:
+    GAO: https://www.gao.gov/products/gao-26-107522
+  origin: N
+  note: IRS 120+ AI use cases & Large Partnership Compliance audit-selection models
+
+graham26:
+  short: Graham & Tucker (2026)
+  cite: Graham & Tucker (2026). The use of artificial intelligence in academic research. *Accounting Horizons* 40(1).
+  links:
+    AH: https://doi.org/10.2308/HORIZONS-2025-281
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5816222
+  pdf: Graham_Tucker_2026_AI_in_Academic_Research_AH.pdf
+  origin: R
+
+guenther23:
+  short: Guenther et al. (2023)
+  cite: Guenther, Peterson, Searcy & Williams (2023). How useful are tax disclosures in predicting effective tax rates? A machine learning approach. *The Accounting Review* 98(5).
+  links:
+    TAR: https://doi.org/10.2308/TAR-2021-0398
+  pdf: Guenther_et_al_2023_Tax_Disclosures_ETR_ML_TAR.pdf
+  origin: S
+  note: moved from Week 5
+
+he26:
+  short: He, Lv, Manela & Wu (2026)
+  cite: He, Lv, Manela & Wu (2026). Chronologically consistent large language models. *Journal of Financial Economics* 185.
+  links:
+    JFE: https://www.sciencedirect.com/science/article/pii/S0304405X26001455
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5159615
+  pdf: He_Lv_Manela_Wu_2026_Chronologically_Consistent_LLMs_JFE.pdf
+  origin: N
+
+hui24:
+  short: Hui, Reshef & Zhou (2024)
+  cite: 'Hui, Reshef & Zhou (2024). The short-term effects of generative artificial intelligence on employment: Evidence from an online labor market. *Organization Science*.'
+  links:
+    OrgSci: https://doi.org/10.1287/orsc.2023.18441
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4527336
+  pdf: Hui_Reshef_Zhou_2024_GenAI_Online_Labor_Market_OrgSci.pdf
+  origin: N
+
+humlum26:
+  short: Humlum & Vestergaard (2026)
+  cite: 'Humlum & Vestergaard (2026). Still waters, rapid currents: Early labor market transformation under generative AI. NBER Working Paper 33777.'
+  links:
+    NBER WP: https://www.nber.org/papers/w33777
+  pdf: Humlum_Vestergaard_2026_Still_Waters_Rapid_Currents_NBERw33777.pdf
+  origin: N
+  note: Danish registers; rules out earnings/hours effects > 2%
+
+keshav07:
+  short: Keshav (2007)
+  cite: Keshav (2007). How to read a paper. *ACM SIGCOMM Computer Communication Review* 37(3).
+  links:
+    CCR: https://doi.org/10.1145/1273445.1273458
+    Free PDF: https://www.cs.princeton.edu/courses/archive/fall18/cos561/papers/HowToRead05.pdf
+  pdf: Keshav_2007_How_to_Read_a_Paper.pdf
+
+kim24:
+  short: Kim, Muhn & Nikolaev (withdrawn)
+  cite: Kim, Muhn & Nikolaev (2024). Financial statement analysis with large language models. Working paper; the arXiv version was withdrawn in Feb 2025.
+  links:
+    arXiv withdrawal notice: https://arxiv.org/abs/2407.17866v3
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4835311
+  pdf: Kim_Muhn_Nikolaev_2024_FSA_with_LLMs_withdrawn.pdf
+  note: 'cautionary case: internal replication inconsistencies; lesson in verification hygiene'
+
+korinek23:
+  short: Korinek (2023)
+  cite: 'Korinek (2023). Generative AI for economic research: Use cases and implications for economists. *Journal of Economic Literature* 61(4).'
+  links:
+    JEL: https://doi.org/10.1257/jel.20231736
+    NBER WP (earlier version): https://www.nber.org/papers/w30957
+  origin: N
+
+law25:
+  short: Law & Shen (2025)
+  cite: Law & Shen (2025). How does artificial intelligence shape audit firms? *Management Science* 71(5).
+  links:
+    MS: https://doi.org/10.1287/mnsc.2022.04040
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3718343
+  pdf: Law_Shen_2025_AI_Shape_Audit_Firms_MS.pdf
+  origin: N
+  note: audit offices grow junior/mid-level headcount +4.3% and improve going-concern/ICFR accuracy; direct contrast to Week 4
+
+li25:
+  short: Li (WP), *AI Washing*
+  cite: Li, Boyuan (2025). AI washing. Working paper, University of Florida.
+  links:
+    Working paper PDF: https://bpb-us-e2.wpmucdn.com/sites.utdallas.edu/dist/8/1090/files/2025/09/AI_Washing_Boyuan_Li.pdf
+  pdf: Li_2026WP_AI_Washing.pdf
+  origin: N
+  note: '"AI talk" in earnings calls vs. "AI walk" in employee resumes/patents; short-run hype vs. long-run discount'
+
+libby24:
+  short: Libby & Witz (2024)
+  cite: Libby & Witz (2024). Can artificial intelligence reduce the effect of independence conflicts on audit firm liability? *Contemporary Accounting Research* 41(2).
+  links:
+    CAR: https://doi.org/10.1111/1911-3846.12941
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3734629
+  pdf: Libby_Witz_2024_AI_Independence_Conflicts_CAR.pdf
+  origin: N
+
+liu26:
+  short: Liu & Subasi (2026 WP)
+  cite: Liu & Subasi (2026). When does generative AI level the playing field? Evidence from crowdsourced earnings forecasts. Working paper.
+  links:
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7253378
+  pdf: Liu_Subasi_2026WP_GenAI_Estimize.pdf
+  note: anchor paper; ChatGPT outages
+
+lopezlira26:
+  short: Lopez-Lira, Tang & Zhu (2026)
+  cite: 'Lopez-Lira, Tang & Zhu (2026). The memorization problem: Can we trust LLMs'' economic forecasts? Working paper.'
+  links:
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5217505
+    arXiv: https://arxiv.org/abs/2504.14765
+  pdf: LopezLira_Tang_Zhu_2026_Memorization_Problem.pdf
+  origin: N
+
+ludwig26:
+  short: Ludwig, Mullainathan & Rambachan (2026)
+  cite: 'Ludwig, Mullainathan & Rambachan (2026). Large language models: An applied econometric framework. *Annual Review of Economics* 18.'
+  links:
+    ARE: https://doi.org/10.1146/annurev-economics-120925-105620
+    NBER WP: https://www.nber.org/papers/w33344
+  pdf: Ludwig_Mullainathan_Rambachan_2026_LLMs_Econometric_Framework_NBERw33344.pdf
+  origin: N
+  note: link LLM/AI-detector measurement error to Weeks 8–10
+
+noy23:
+  short: Noy & Zhang (2023)
+  cite: Noy & Zhang (2023). Experimental evidence on the productivity effects of generative artificial intelligence. *Science* 381(6654).
+  links:
+    Science: https://doi.org/10.1126/science.adh2586
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4375283
+  origin: R
+
+otis26:
+  short: Otis et al. (2026)
+  cite: 'Otis, Clarke, Delecourt, Holtz & Koning (2026). The uneven impact of generative artificial intelligence on entrepreneurial performance: Evidence from a field experiment in Kenya. *Management Science*.'
+  links:
+    MS: https://doi.org/10.1287/mnsc.2024.06909
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4671369
+  origin: R
+
+peecher26:
+  short: Peecher et al. (2026)
+  cite: 'Peecher, Pietsch, Stirnkorb & Yamoah (2026). Coping with changing skill requirements: Does disaffirmation versus affirmation affect auditors'' reliance on AI-supported advice from specialists? *Contemporary Accounting Research* 43(2).'
+  links:
+    CAR: https://doi.org/10.1111/1911-3846.70040
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4409843
+  pdf: Peecher_et_al_2026_Auditor_Reliance_AI_Advice_CAR.pdf
+  origin: N
+
+shanthikumar26:
+  short: Shanthikumar & Yoo (2026)
+  cite: 'Shanthikumar & Yoo (2026). Beyond automation: AI and the human value of sell-side analysts. *Journal of Accounting Research*.'
+  links:
+    JAR: https://doi.org/10.1111/1475-679x.70083
+    SSRN: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5040339
+  origin: R
+
+vanderheijden22:
+  short: van der Heijden (2022)
+  cite: 'van der Heijden (2022). Predicting industry sectors from financial statements: An illustration of machine learning in accounting research. *The British Accounting Review* 54(5).'
+  links:
+    BAR: https://doi.org/10.1016/j.bar.2022.101096
+  pdf: VanDerHeijden_2022_ML_Industry_Sectors_BAR_accepted.pdf
+  origin: S
