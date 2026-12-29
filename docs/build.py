@@ -2,7 +2,7 @@
 # requires-python = ">=3.11"
 # dependencies = ["markdown", "pyyaml"]
 # ///
-"""Rebuild the README, course site, PDF status, and Canvas pages from plan.md. Writes local files only."""
+"""Rebuild the README, course site, PDF status, and Canvas pages from docs/plan.md. Writes local files only."""
 import html
 import re
 import sys
@@ -13,8 +13,8 @@ from pathlib import Path
 import markdown
 import yaml
 
-ROOT = Path(__file__).parent
-SYLLABUS = "ACCTG-6910 Syllabus.docx"
+ROOT = Path(__file__).parent.parent
+SYLLABUS = "docs/ACCTG-6910 Syllabus.docx"
 PAPER_LINK = re.compile(r"\]\(#([a-z]+\d+[a-z]?)\)")
 errors, warnings = [], []
 
@@ -58,8 +58,8 @@ def table(header, rows):
 
 # --- Load -------------------------------------------------------------------
 
-papers = yaml.safe_load(read("papers.yml"))
-_, settings, outline = read("plan.md").split("---\n", 2)
+papers = yaml.safe_load(read("docs/papers.yml"))
+_, settings, outline = read("docs/plan.md").split("---\n", 2)
 settings = yaml.safe_load(settings)
 breaks = settings["no_class"]
 outline = re.sub(r"<!--.*?-->", "", outline, flags=re.S).split("# Parking lot")[0]
@@ -78,7 +78,7 @@ def parse_plan():
             weeks.append(week)
             parts[-1]["weeks"].append(week)
             if week["n"] != len(weeks):
-                errors.append(f"plan.md: found Week {week['n']} where Week {len(weeks)} belongs")
+                errors.append(f"docs/plan.md: found Week {week['n']} where Week {len(weeks)} belongs")
             when += timedelta(7)
         elif line.startswith("> "):
             parts[-1]["blurb"] = line[2:]
@@ -92,27 +92,27 @@ def parse_plan():
             if m[3]:
                 week["teams"][m[1]] = m[3]
         else:
-            errors.append(f"plan.md: can't read {line!r}")
+            errors.append(f"docs/plan.md: can't read {line!r}")
     return parts, weeks
 
 
 def load_session(week):
     """Attach the topic, slug, and body from weeks/week-NN-<topic>.md."""
-    files = list((ROOT / "weeks").glob(f"week-{week['n']:02}-*.md"))
+    files = list((ROOT / "docs/weeks").glob(f"week-{week['n']:02}-*.md"))
     if len(files) != 1:
-        errors.append(f"weeks/: expected one week-{week['n']:02}-*.md, found {len(files)}")
+        errors.append(f"docs/weeks/: expected one week-{week['n']:02}-*.md, found {len(files)}")
         return
     heading, body = files[0].read_text(encoding="utf-8").split("\n", 1)
     week["topic"] = heading.removeprefix("# ").strip()
     week["slug"] = f"week-{week['n']:02}-{slugify(week['topic'])}"
     if files[0].stem != week["slug"]:
-        errors.append(f"weeks/{files[0].name}: heading and filename differ; expected {week['slug']}.md")
+        errors.append(f"docs/weeks/{files[0].name}: heading and filename differ; expected {week['slug']}.md")
     for key in re.findall(r"\{lead:(\w+)\}", body):
         if key not in week["teams"]:
-            errors.append(f"weeks/{files[0].name}: {{lead:{key}}} has no team in plan.md")
+            errors.append(f"docs/weeks/{files[0].name}: {{lead:{key}}} has no team in docs/plan.md")
     for key in PAPER_LINK.findall(body):
         if key not in papers:
-            errors.append(f"weeks/{files[0].name}: unknown paper {key}")
+            errors.append(f"docs/weeks/{files[0].name}: unknown paper {key}")
     week["body"] = re.sub(r"\{lead:(\w+)\}", lambda m: week["teams"].get(m[1], "?"), body).strip()
 
 
@@ -139,11 +139,11 @@ def check_plan():
     for week in weeks:
         for key in week["required"] + week["optional"]:
             if key not in papers:
-                errors.append(f"plan.md: Week {week['n']} lists unknown paper {key}")
+                errors.append(f"docs/plan.md: Week {week['n']} lists unknown paper {key}")
             if key in seen:
-                errors.append(f"plan.md: {key} is in Weeks {seen[key]} and {week['n']}")
+                errors.append(f"docs/plan.md: {key} is in Weeks {seen[key]} and {week['n']}")
             seen[key] = week["n"]
-    warnings.extend(f"papers.yml: {key} is not in plan.md" for key in papers.keys() - seen.keys())
+    warnings.extend(f"docs/papers.yml: {key} is not in docs/plan.md" for key in papers.keys() - seen.keys())
     for key, paper in papers.items():
         if "pdf" in paper and not (ROOT / "papers" / paper["pdf"]).exists():
             warnings.append(f"papers/{paper['pdf']} is missing")
@@ -335,7 +335,7 @@ for week in weeks:
 for page in (ROOT / "canvas/pages").glob("week-*.html"):
     if page.stem not in {w["slug"] for w in weeks}:
         warnings.append(f"canvas/pages/{page.name} no longer matches a week; delete it, and rename its Canvas page")
-if (ROOT / "roster.yml").exists() and any((roster := yaml.safe_load(read("roster.yml"))).values()):
+if (ROOT / "docs/roster.yml").exists() and any((roster := yaml.safe_load(read("docs/roster.yml"))).values()):
     write("canvas/pages/teams.html", teams_page(roster))
 
 print("\n".join(f"warning: {w}" for w in warnings) or "no warnings")

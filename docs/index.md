@@ -20,7 +20,7 @@ Team-led papers are in **bold**; everyone reads them closely. Other required pap
 
 | Wk | Date | Part | Topic | Papers | Leads |
 |---|---|---|---|---|---|
-| [1](#week-1) | Jan 13 | I | Kickoff: why AI matters for accounting now | [Keshav (2007)](#keshav07); [Eulerich et al. (2024)](#eulerich24); [Graham & Tucker (2026)](#graham26) | Instructor |
+| [1](#week-1) | Jan 13 | I | Kickoff: why AI matters for accounting now | [Graham & Tucker (2026)](#graham26); [Keshav (2007)](#keshav07); [Eulerich et al. (2024)](#eulerich24) | Instructor |
 | [2](#week-2) | Jan 20 | I | AI technologies & the accounting information framework | [Cao, Chen, Ma & Srinivasan (2026)](#cao26); [Agrawal, Gans & Goldfarb (2019)](#agrawal19); [Eloundou et al. (2024)](#eloundou24) | Instructor |
 | [3](#week-3) | Jan 27 | I | GenAI and productivity: gains, slowdowns, homogenization | [Brynjolfsson, Li & Raymond (2025)](#brynjolfsson25); [Doshi & Hauser (2024)](#doshi24); [Becker et al. (METR, 2025)](#becker25) | Instructor |
 | [4](#week-4) | Feb 3 | I | GenAI and jobs: the labor-market evidence | **[Humlum & Vestergaard (2026)](#humlum26)**; [Brynjolfsson, Chandar & Chen (*Canaries*, 2026)](#brynjolfsson26) | Team 1 |
@@ -66,11 +66,13 @@ From Week 4 on, everyone not presenting takes one role (2–3 people per role). 
 
 ## Week 1 · Jan 13: Kickoff {#week-1}
 
+**Due:** Before the first class, read Keshav (2007), then try out the first  two passes on Graham & Tucker (2026) on your own. It is a short editorial review with no data or methods to work through. We read Eulerich et al. (2024) together in class, so it needs no advance reading.
+
 - **6:00–6:30** Introductions, course map, teams, roles, and the AI-use disclosure policy.
 - **6:30–7:15** How to read a paper ([Keshav](#keshav07)'s three passes). Practice a 10-minute first pass on [Eulerich et al.](#eulerich24) together.
 - **7:15–7:25** Break.
-- **7:25–8:30** [Eulerich et al.](#eulerich24): what is the question, and why now? Live demo: give a current LLM a CPA exam question and compare it with the paper's results.
-- **8:30–9:00** [Graham & Tucker](#graham26): how researchers use AI, and the norms for this course. Hand out the one-page reading template.
+- **7:25–8:30** [Eulerich et al.](#eulerich24), read together: walk through the question, the data, and the main results tables. Live demo: give a current LLM a CPA exam question and compare it with the paper's results.
+- **8:30–9:00** [Graham & Tucker](#graham26) (read before class): how researchers use AI, and the norms for this course. Hand out the one-page reading template.
 
 *Optional:* [Bick, Blandin & Deming (2026)](#bick26).
 

@@ -28,5 +28,9 @@ papers/**/*.pdf
 papers/*.pdf
 
 # Student names
-roster.yml
+docs/roster.yml
 canvas/pages/teams.html
+
+# Syllabus files: Word drafts and PDF exports (kept locally, not in git)
+*.docx
+*Syllabus*.pdf

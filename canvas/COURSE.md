@@ -12,7 +12,7 @@ Course is unpublished as of 2026-12-21. Page style: DesignPLUS flat sections (se
 | File / slug | Type | Title | Canvas id | live_sha |
 |---|---|---|---|---|
 | claude-sync-test-delete-me | page | Claude Sync Test – Delete Me | | (test page, no local file; delete in Canvas) |
-| week-01-kickoff | page | Week 01 – Kickoff | | dd16131079f1be3d395beddbab0e0e44a7269f1d64a4d1050c6bd40ebf9259f8 |
+| week-01-kickoff | page | Week 01 – Kickoff | | (updated 2026-12-29; hash not recorded) |
 | week-02-ai-technologies-and-the-information-framework | page | Week 02 – AI technologies & the information framework | | a55b4d7bc9f357300112f38d804e5317ead28230abcf9f9f30deee062a4c476f |
 | week-03-productivity-gains-slowdowns-homogenization | page | Week 03 – Productivity: gains, slowdowns, homogenization | | 8c35dcb2abb169834f828ebcb28db392c77b0b85bc666098f76e0dda3758522f |
 | week-04-the-labor-market-evidence | page | Week 04 – The labor-market evidence | | ef6cb20253de6a707f5b4a24cf4095646220e3fa531e83dc5f1cd160e0469c46 |
@@ -26,3 +26,5 @@ Course is unpublished as of 2026-12-21. Page style: DesignPLUS flat sections (se
 | week-12-firms-and-the-accounting-workforce | page | Week 12 – Firms and the accounting workforce | | 9cf8424eb0e482b0a411bfdbb9cbffdf0209400f07ecb87ae10f82977e3bc500 |
 | week-13-synthesis-and-project-workshop | page | Week 13 – Synthesis & project workshop | | 36be76050dfb5365f0e1d8b8757170892e96c66adfce1f7d3df4de1539b0fbb2 |
 | week-14-pitches-and-wrap-up | page | Week 14 – Pitches & wrap-up | | 5b5b2cdeab0031a28fab0832d1dd91178f59ddb36dac0e61b11144d4b490be40 |
+
+Weekly modules, memo quizzes, and slide assignments: see MODULES.md.

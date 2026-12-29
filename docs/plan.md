@@ -10,8 +10,8 @@ no_class:
 lead:     who runs a week with no team     read:  what to read when there are no papers
 due:      printed for students             note:  never published to the site or Canvas (GitHub shows this file)
 
-Paper keys live in papers.yml. Session plans and role prompts live in weeks/week-NN-<topic>.md.
-After editing, run:  uv run build.py
+Paper keys live in docs/papers.yml. Session plans and role prompts live in docs/weeks/week-NN-<topic>.md.
+After editing, run:  uv run docs/build.py
 -->
 
 # Part I: The question
@@ -20,9 +20,10 @@ After editing, run:  uv run build.py
 
 ## Week 1: Kickoff: why AI matters for accounting now
 - lead: Instructor
+- due: Before the first class, read Keshav (2007), then try out the first  two passes on Graham & Tucker (2026) on your own. It is a short editorial review with no data or methods to work through. We read Eulerich et al. (2024) together in class, so it needs no advance reading.
+- graham26
 - keshav07
 - eulerich24
-- graham26
 - bick26 ?
 
 ## Week 2: AI technologies & the accounting information framework

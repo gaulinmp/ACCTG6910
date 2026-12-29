@@ -1,3 +1,14 @@
 title: "ACCTG 6910: AI & LLMs in Accounting Research"
 description: "Spring 2027 · Wednesdays 6:00–9:00 PM · University of Utah"
 theme: minima
+# Course source files that live here but are not site pages
+exclude:
+  - plan.md
+  - weeks/
+  - build.py
+  - papers.yml
+  - roster.yml
+  - pyproject.toml
+  - uv.lock
+  - "*.docx"
+  - "*Syllabus*.pdf"
